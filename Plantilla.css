@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header > img {
+    width: 300px;
+}
+
+header {
+    padding: 15px 30px;
+    background-color: #04852d;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex: 1;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+footer {
+    padding: 15px 30px;
+    background-color: #04852d;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer > img{
+    width: 300px;
+}
+
+.porteros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.porteros-grid img {
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #04852d;
+    transition: transform 0.3s ease;
+    height: 90%;
+}
+
+.defensas-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.defensas-grid img {
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #04852d;
+    transition: transform 0.3s ease;
+    height: 90%;
+}
+
+.mediocentros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.mediocentros-grid img {
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #04852d;
+    transition: transform 0.3s ease;
+    height: 90%;
+}
+
+.delanteros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.delanteros-grid img {
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #04852d;
+    transition: transform 0.3s ease;
+    height: 90%;
+}
+
+img{
+    width: 300px;
+    transition: transform 0.5s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+body {
+    background: linear-gradient(to bottom, #04852d, white, #04852d);
+}
+
+.porteros-grid img, .defensas-grid img, .mediocentros-grid img, .delanteros-grid img {
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 0.2rem solid #04852d;
+    background-color: white;
+    transition: transform 0.3s ease;
+    height: 90%;
+    object-fit: contain;
+}
+
+h1{
+    border-radius: 20px;
+    padding: 20px;
+    border: solid;
+    background-color: white;
+    width: 40%;
+    
+}
+

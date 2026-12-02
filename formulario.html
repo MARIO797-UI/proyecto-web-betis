@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./formulario.css">
+    <link rel="shortcut icon" href="./multimedia/escudo betis.ico" type="image/x-icon">
+
+    <title>Real Betis Balompié - Proyecto Web</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="./multimedia/Escudo y lema del Real Betis.png" alt="Escudo del Real Betis">
+
+        <nav>
+            <a href="proyectoweb.html">Inicio</a>
+            <a href="Plantilla.html">Plantilla</a>
+            <a href="Himno.html">Himno</a>
+            <a href="formulario.html">Contacto</a>
+        </nav>
+    </header>
+
+    
+<main>
+
+    <section class="formulario">
+
+        <h2>¡Contacta con nosotros!</h2>
+
+        <p class="descripcion">
+            Comparte tu pasión por las trece barras.
+            Déjanos tu mensaje y contacta con nosotros.
+        </p>
+
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre"
+                placeholder="Introduce tu nombre" required>
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos"
+                placeholder="Introduce tus apellidos" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo"
+                placeholder="ejemplo@gmail.com" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono"
+                placeholder="Introduce tu teléfono">
+
+            <label for="motivo">Motivo del contacto:</label>
+
+            <select id="motivo" name="motivo">
+                <option value="">Selecciona una opción</option>
+                <option value="informacion">Información</option>
+                <option value="entradas">Entradas</option>
+                <option value="socio">Ser socio</option>
+                <option value="sugerencia">Sugerencias</option>
+                <option value="otro">Otro motivo</option>
+            </select>
+
+            <p class="pregunta">¿Eres aficionado del Betis?</p>
+
+            <div class="opciones">
+
+                <label>
+                    <input type="radio" name="betico" value="si">
+                    Sí, soy bético 💚
+                </label>
+
+                <label>
+                    <input type="radio" name="betico" value="no">
+                    No
+                </label>
+
+            </div>
+
+            <label for="mensaje">Escribe tu mensaje:</label>
+
+            <textarea id="mensaje" name="mensaje"
+                rows="5"
+                placeholder="Escribe aquí tu mensaje..."></textarea>
+
+            <div class="botones">
+
+                <button type="submit">Enviar formulario</button>
+
+                <button type="reset" class="borrar">
+                    Borrar datos
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <section class="ubicacion">
+
+        <h2>¿Dónde estamos?</h2>
+
+        <p>
+            Encuéntranos en nuestro estadio, el Benito Villamarín,
+            situado en Sevilla.
+        </p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Estadio%20Benito%20Villamarin%20Sevilla&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+        <p class="direccion">
+            📍 Avenida de Heliópolis, Sevilla.
+        </p>
+
+    </section>
+
+</main>
+
+
+    <footer>
+        <img src="./multimedia/Escudo y lema del Real Betis.png" alt="Escudo del Real Betis">
+    </footer>
+
+</body>
+
+</html>
